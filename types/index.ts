@@ -14,6 +14,8 @@ export interface ProjectImage {
   /** Required so next/image can reserve space and avoid layout shift. */
   width: number;
   height: number;
+  /** Optional line shown under the image in a project gallery. */
+  caption?: string;
 }
 
 /** The link row on a project detail page. Only include links that exist. */

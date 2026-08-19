@@ -34,7 +34,26 @@ export const projects: Project[] = [
       width: 1600,
       height: 1000,
     },
-    gallery: [],
+    gallery: [
+      {
+        src: "/projects/example-one/02-shot.png",
+        alt: "Second view of Example One",
+        width: 1600,
+        height: 1000,
+      },
+      {
+        src: "/projects/example-one/03-shot.png",
+        alt: "Third view of Example One",
+        width: 1600,
+        height: 1000,
+      },
+      {
+        src: "/projects/example-one/04-shot.png",
+        alt: "Fourth view of Example One",
+        width: 1600,
+        height: 1000,
+      },
+    ],
   },
   {
     slug: "example-two",
