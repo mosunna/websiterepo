@@ -3,8 +3,6 @@ import type { SiteConfig } from "@/types";
 /**
  * Everything personal about the site lives here.
  * No component hardcodes any of it.
- *
- * TODO: three placeholder links below — search for "TODO" and fill them in.
  */
 export const site: SiteConfig = {
   name: "Mosunna Landais",
@@ -22,9 +20,9 @@ export const site: SiteConfig = {
   // intro: "cs student building games and tools.",
 
   links: {
-    github: "https://github.com/TODO", // TODO: your GitHub profile URL
-    linkedin: "https://linkedin.com/in/TODO", // TODO: your LinkedIn URL
-    email: "TODO@example.com", // TODO: your email address
+    github: "https://github.com/mosunna",
+    linkedin: "https://www.linkedin.com/in/mosunna-landais/",
+    email: "mosunnal@gmail.com",
     resume: "/resume.pdf", // add the PDF at public/resume.pdf
   },
 };
