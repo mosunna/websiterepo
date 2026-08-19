@@ -47,7 +47,12 @@ export interface Project {
 }
 
 export interface SkillGroup {
-  title: "Programming Languages" | "Developer Tools";
+  /**
+   * Group heading, e.g. "Programming Languages".
+   * Free string rather than a fixed union so you can add, rename, or
+   * reorder groups in data/skills.ts without touching this file.
+   */
+  title: string;
   items: string[];
 }
 
